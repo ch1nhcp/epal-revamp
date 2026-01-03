@@ -14,8 +14,6 @@ export function MobileMenu() {
       <PopoverTrigger asChild>
         <Button
           variant="ghost"
-          size="icon"
-          className="md:hidden"
         >
           <MenuIcon />
         </Button>
@@ -23,7 +21,7 @@ export function MobileMenu() {
       <PopoverContent
         side="right"
         align="end"
-        className="mt-[56px] w-[300px] p-0 border-none rounded-l-2xl"
+        className="mt-[56px] p-0 border-none rounded-xl"
         sideOffset={0}
       >
         <div className="h-auto">
